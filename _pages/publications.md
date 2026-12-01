@@ -38,7 +38,7 @@ nav_order: 3
   *Journal of Plant Ecology*, 17(6), rtae096.<br>
   [DOI](https://doi.org/10.1093/jpe/rtae096)
 
-- **Innovation origin ability and technological path development of urban strategic emerging industries**<br>
+- **Government intervention, innovation origin ability and technological path development of urban strategic emerging industries**<br>
   J. Wang, K. Zhao, and **Qingquan Xie**.<br>
   *Studies in Science of Science*, 42(11), 2454–2464. In Chinese.<br>
   [Journal article](https://kxxyj.magtechjournal.com/kxxyj/CN/Y2024/V42/I11/2454)

@@ -28,7 +28,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a second-year master's student in the [Department of Statistics](https://stat.uw.edu/) at the [University of Washington](https://www.washington.edu/), where I also earned a B.S. in [Applied & Computational Mathematical Science](https://acms.washington.edu/) and a B.A. in [Sociology](https://soc.washington.edu/).
+I am a second-year master's student in the [Department of Statistics](https://stat.uw.edu/) at the [University of Washington](https://www.washington.edu/), where I also earned a B.S. in [Applied & Computational Mathematical Sciences](https://acms.washington.edu/) and a B.A. in [Sociology](https://soc.washington.edu/).
 
 I use statistical and computational methods to study social networks and how people express judgments. With Tyler H. McCormick, I study how language-model agents perceive the social networks they form. In a separate project, I analyze expert whisky reviews to examine how descriptions of sensory experience convey evaluations. My broader interests include causal inference and statistical methods for social science. Before my master's, I worked on ecological data analysis at the Chinese Academy of Sciences.
 
